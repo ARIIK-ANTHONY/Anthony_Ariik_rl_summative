@@ -1,0 +1,14 @@
+run_name,algo,learning_rate,gamma,hidden_size,frames_per_batch,gae_lambda,entropy_coef,critic_coef,max_grad_norm,clip_epsilon,ppo_epochs,episodes,mean_reward_last20
+reinforce_seed1,reinforce,0.0003,0.98,128,1200,,,,,,,5873,13.011
+reinforce_seed2,reinforce,0.0003,0.98,128,1200,,,,,,,5996,13.182
+reinforce_run0,reinforce,0.0003,0.98,128,600,,,,1.0,,,1038,14.424
+reinforce_run1,reinforce,0.0001,0.98,128,600,,,,1.0,,,1001,13.162
+reinforce_run2,reinforce,0.001,0.98,128,600,,,,1.0,,,1256,13.381
+reinforce_run3,reinforce,0.0003,0.95,128,600,,,,1.0,,,1082,9.991
+reinforce_run4,reinforce,0.0003,0.99,128,600,,,,1.0,,,1041,13.356
+reinforce_run5,reinforce,0.0003,0.98,64,600,,,,1.0,,,1029,10.898
+reinforce_run6,reinforce,0.0003,0.98,256,600,,,,1.0,,,1111,9.86
+reinforce_run7,reinforce,0.0003,0.98,128,300,,,,1.0,,,1066,16.298
+reinforce_run8,reinforce,0.0003,0.98,128,1200,,,,1.0,,,1029,15.333
+reinforce_run9,reinforce,0.003,0.98,128,600,,,,1.0,,,1513,9.931
+reinforce_model,reinforce,0.0003,0.98,128,1200,,,,1.0,,,6053,11.511

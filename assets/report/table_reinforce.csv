@@ -1,0 +1,11 @@
+run_name,learning_rate,gamma,hidden_size,frames_per_batch,max_grad_norm,episodes,mean_reward_last20
+reinforce_run0,0.0003,0.98,128,600,1.0,1038,14.424
+reinforce_run1,0.0001,0.98,128,600,1.0,1001,13.162
+reinforce_run2,0.001,0.98,128,600,1.0,1256,13.381
+reinforce_run3,0.0003,0.95,128,600,1.0,1082,9.991
+reinforce_run4,0.0003,0.99,128,600,1.0,1041,13.356
+reinforce_run5,0.0003,0.98,64,600,1.0,1029,10.898
+reinforce_run6,0.0003,0.98,256,600,1.0,1111,9.86
+reinforce_run7,0.0003,0.98,128,300,1.0,1066,16.298
+reinforce_run8,0.0003,0.98,128,1200,1.0,1029,15.333
+reinforce_run9,0.003,0.98,128,600,1.0,1513,9.931

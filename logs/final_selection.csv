@@ -1,0 +1,13 @@
+algorithm,candidate_run,sweep_reward_30k,validation_reward,chosen
+dqn,dqn_run12,38.035,47.87,yes
+dqn,dqn_run10,32.761,40.01,
+dqn,dqn_run11,29.835,37.14,
+reinforce,reinforce_run7,16.298,13.98,
+reinforce,reinforce_run8,15.333,14.12,yes
+reinforce,reinforce_run0,14.424,13.92,
+a2c,a2c_run9,16.896,13.75,
+a2c,a2c_run1,14.927,17.06,yes
+a2c,a2c_run5,14.524,14.42,
+ppo,ppo_run5,15.767,19.75,yes
+ppo,ppo_run1,15.642,17.17,
+ppo,ppo_run6,14.632,15.74,

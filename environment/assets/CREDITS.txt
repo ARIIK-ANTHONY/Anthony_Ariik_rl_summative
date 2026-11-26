@@ -1,0 +1,13 @@
+Pixel art in this folder is by Kenney Vleugels (www.kenney.nl), released under
+Creative Commons Zero (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/).
+Credit is not required but is given here.
+
+  roguelikeChar_transparent.png    "Roguelike Characters pack"
+      https://opengameart.org/content/roguelike-character-pack
+  roguelikeIndoor_transparent.png  "Roguelike Indoor pack"
+      https://opengameart.org/content/roguelike-indoor-pack
+
+Both sheets use 16x16 pixel tiles with a 1 pixel margin. The learners and the
+tutor are assembled in code (environment/rendering.py) from the body, clothing
+and hair pieces of the characters sheet; the desks, chairs, plants and posters
+come from the indoor sheet.

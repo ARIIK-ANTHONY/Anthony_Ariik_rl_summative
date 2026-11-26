@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv*/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.ipynb_checkpoints/
+
+# Submit these report files to Canvas, not GitHub.
+assets/report/Mission_Based_RL_Report.docx
+assets/report/Mission_Based_RL_Report.pdf
+
+# NOTE: models/*.pt, assets/*.png and logs/ are committed on purpose so
+# `uv run play.py` works right after cloning (no retraining needed).
+.pytest_cache/

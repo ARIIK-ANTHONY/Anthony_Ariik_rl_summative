@@ -1,0 +1,21 @@
+scenario,policy,mode,episodes,mean_reward,std_reward,ci95,mean_shaped_reward,mean_points,mean_learners_kept,dead_tablet_rate,help_share,charge_share,wait_share
+unseen_start,DQN,greedy,100,47.719,7.748,1.519,45.476,41.911,5.24,0.0,0.816,0.125,0.06
+unseen_start,PPO,sampled,100,19.958,1.275,0.25,18.093,25.758,6.0,1.0,0.848,0.0,0.152
+unseen_start,PPO,greedy,100,18.649,4.215,0.826,16.674,26.8,4.76,0.71,0.265,0.0,0.735
+unseen_start,A2C,sampled,100,15.788,6.553,1.284,13.794,23.648,5.32,0.88,0.907,0.037,0.055
+unseen_start,A2C,greedy,100,-2.767,1.804,0.354,-4.761,5.472,6.0,1.0,1.0,0.0,0.0
+unseen_start,REINFORCE,sampled,100,14.531,6.564,1.287,12.603,21.684,5.63,0.95,0.946,0.018,0.036
+unseen_start,REINFORCE,greedy,100,-7.892,0.381,0.075,-9.922,0.998,6.0,1.0,1.0,0.0,0.0
+unseen_start,Scripted tutor,reference,100,57.507,8.83,1.731,55.138,48.137,5.86,0.0,0.868,0.132,0.0
+unseen_start,Nearest first,reference,100,-23.039,1.537,0.301,-26.964,8.215,1.0,0.0,0.887,0.113,0.0
+unseen_start,Random,reference,100,15.306,10.516,2.061,13.04,24.62,3.74,0.35,0.759,0.125,0.116
+stress_test,DQN,greedy,100,20.036,14.402,2.823,17.758,38.301,1.71,0.29,0.469,0.072,0.46
+stress_test,PPO,sampled,100,25.951,1.052,0.206,24.095,31.702,6.0,1.0,0.959,0.0,0.041
+stress_test,PPO,greedy,100,26.102,2.408,0.472,24.246,32.203,5.92,1.0,0.85,0.0,0.15
+stress_test,A2C,sampled,100,13.379,7.127,1.397,11.4,25.873,4.35,0.9,0.903,0.04,0.057
+stress_test,A2C,greedy,100,-1.888,1.765,0.346,-3.874,6.35,6.0,1.0,1.0,0.0,0.0
+stress_test,REINFORCE,sampled,100,15.127,5.842,1.145,13.213,25.292,4.97,0.97,0.941,0.018,0.041
+stress_test,REINFORCE,greedy,100,-7.732,0.381,0.075,-9.762,1.158,6.0,1.0,1.0,0.0,0.0
+stress_test,Scripted tutor,reference,100,35.649,22.605,4.431,33.371,47.512,2.45,0.0,0.764,0.236,0.0
+stress_test,Nearest first,reference,100,-19.332,3.424,0.671,-22.636,10.74,0.88,0.0,0.78,0.22,0.0
+stress_test,Random,reference,100,6.085,9.461,1.854,3.862,23.959,2.59,0.53,0.759,0.122,0.119
