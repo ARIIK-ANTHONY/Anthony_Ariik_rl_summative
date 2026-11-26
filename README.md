@@ -110,17 +110,62 @@ project_root/
 
 ## Setup
 
+### Prerequisites
+
+- **Python 3.11**. The project pins this version in `.python-version`.
+- **uv**, which creates the project environment and installs the dependencies.
+  Install it using the instructions for your operating system at
+  [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/).
+- **Git**, to clone the repository.
+
+### First-time setup
+
+Clone the repository and enter its folder:
+
 ```bash
-uv sync
-uv run main.py        # quick look at the environment (no training needed)
-uv run pytest         # sanity-check the environment
+git clone https://github.com/ARIIK-ANTHONY/Anthony_Ariik_rl_summative.git
+cd Anthony_Ariik_rl_summative
 ```
 
-Watch a trained agent (needs checkpoints in `models/`, see Training below):
+Then create the environment and install the project dependencies:
 
 ```bash
-uv run play.py --algo dqn --checkpoint models/dqn/dqn_model.pt
-uv run play.py --algo pg  --checkpoint models/pg/ppo_model.pt
+uv sync
+```
+
+`uv sync` uses the project's Python 3.11 requirement and lockfile. If Python
+3.11 is not installed and uv cannot find or install it automatically, install
+Python 3.11 and run `uv sync` again.
+
+### Run the demo
+
+The trained model checkpoints are included in the repository, so you do not
+need to train a model first. To watch the DQN tutor in the animated classroom,
+run:
+
+```bash
+uv run play.py --algo dqn --checkpoint models/dqn/dqn_model.pt --episodes 1
+```
+
+This opens a pygame window and plays one episode using the saved DQN model.
+Keep the window visible while it runs. To watch a policy-gradient model
+instead, for example PPO, use:
+
+```bash
+uv run play.py --algo pg --checkpoint models/pg/ppo_model.pt --episodes 1
+```
+
+The following quick check runs random actions and prints the environment
+progress in the terminal; it does not open the animated demo:
+
+```bash
+uv run main.py
+```
+
+To run the environment tests:
+
+```bash
+uv run pytest
 ```
 
 To open the training notebook with the project environment:
