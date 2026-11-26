@@ -213,11 +213,3 @@ Training plots and the sweep-table "last 20" column show shaped training
 returns. Policy comparison and model selection use task returns with the
 shaping term removed, so the different discount settings are compared on the
 same reward.
-
-## Asset credit
-
-The pixel art in `environment/assets/` is by Kenney (www.kenney.nl), released
-under CC0 — see `environment/assets/CREDITS.txt`. The learners and the tutor are
-assembled in code from the Roguelike Characters pack's body, clothing and hair
-pieces; the desks, chairs, plants and posters come from the Roguelike Indoor
-pack.
